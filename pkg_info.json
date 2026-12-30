@@ -1,0 +1,8 @@
+{
+  "filename": "zebrafish.db0_3.22.0.tar.gz",
+  "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+  "package": "zebrafish.db0",
+  "source_ver": "src/contrib/zebrafish.db0_3.22.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/zebrafish.db0_3.22.0.tar.gz",
+  "version": "3.22.0"
+}
